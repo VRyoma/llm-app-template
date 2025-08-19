@@ -1,0 +1,21 @@
+# FastAPI関連
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# HTTP通信
+requests==2.31.0
+httpx==0.25.2
+
+# ファイル処理
+pathlib2==2.3.7
+
+# ログ処理
+python-multipart==0.0.6
+
+# 開発・デバッグ用（オプション）
+rich==13.7.0        # 美しいログ出力
+psutil==5.9.6       # システム監視
+
+# その他
+python-dotenv==1.0.0  # 環境変数管理

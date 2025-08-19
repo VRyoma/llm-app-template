@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🤖 Local LLM Chat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="header-content">
+        <h1>🤖 Local LLM Chat</h1>
+        <div class="header-info">
+          <div class="status" id="status">初期化中...</div>
+          <div class="model-info" id="model-info">モデル: 確認中...</div>
+        </div>
+      </div>
+    </header>
+    
+    <div id="chat-container">
+      <div id="messages"></div>
+      <div id="input-container">
+        <input type="text" id="message-input" placeholder="メッセージを入力してください..." autofocus>
+        <button id="send-button">送信</button>
+      </div>
+      
+      <div id="controls">
+        <button id="clear-chat" class="control-btn">🗑️ クリア</button>
+        <button id="export-chat" class="control-btn">📁 エクスポート</button>
+      </div>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
